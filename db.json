@@ -1,0 +1,114 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic White T-Shirt",
+      "price": 499,
+      "image": "/images/tshirt.png",
+      "category": "Clothing",
+      "rating": 4.2,
+      "description": "Comfortable cotton t-shirt perfect for everyday wear",
+      "stock": 50
+    },
+    {
+      "id": "2",
+      "name": "Running Sneakers",
+      "price": 2999,
+      "image": "/images/sneakers.png",
+      "category": "Footwear",
+      "rating": 4.5,
+      "description": "High-performance running shoes with excellent cushioning",
+      "stock": 25
+    },
+    {
+      "id": "3",
+      "name": "Denim Jeans",
+      "price": 1999,
+      "image": "/images/jeans.png",
+      "category": "Clothing",
+      "rating": 4.3,
+      "description": "Classic blue denim jeans with perfect fit",
+      "stock": 30
+    },
+    {
+      "id": "4",
+      "name": "Leather Wallet",
+      "price": 899,
+      "image": "/images/wallet.png",
+      "category": "Accessories",
+      "rating": 4.7,
+      "description": "Premium leather wallet with multiple card slots",
+      "stock": 40
+    },
+    {
+      "id": "5",
+      "name": "Wireless Headphones",
+      "price": 3999,
+      "image": "/images/headphones.png",
+      "category": "Electronics",
+      "rating": 4.6,
+      "description": "Noise-cancelling wireless headphones with long battery life",
+      "stock": 15
+    },
+    {
+      "id": "6",
+      "name": "Cotton Hoodie",
+      "price": 1499,
+      "image": "/images/hoodie.png",
+      "category": "Clothing",
+      "rating": 4.4,
+      "description": "Warm and comfortable cotton hoodie for cold days",
+      "stock": 35
+    },
+    {
+      "id": "7",
+      "name": "Smart Watch",
+      "price": 5999,
+      "image": "/images/watch.png",
+      "category": "Electronics",
+      "rating": 4.8,
+      "description": "Feature-rich smartwatch with fitness tracking",
+      "stock": 20
+    },
+    {
+      "id": "8",
+      "name": "Canvas Backpack",
+      "price": 1299,
+      "image": "/images/backpack.png",
+      "category": "Accessories",
+      "rating": 4.1,
+      "description": "Durable canvas backpack perfect for daily use",
+      "stock": 45
+    },
+    {
+      "id": "9",
+      "name": "Sport Shoes",
+      "price": 2499,
+      "image": "/images/sport-shoes.png",
+      "category": "Footwear",
+      "rating": 4.3,
+      "description": "Versatile sport shoes for various activities",
+      "stock": 28
+    },
+    {
+      "id": "10",
+      "name": "Sunglasses",
+      "price": 799,
+      "image": "/images/sunglasses.png",
+      "category": "Accessories",
+      "rating": 4,
+      "description": "Stylish sunglasses with UV protection",
+      "stock": 60
+    }
+  ],
+  "cart": [
+    {
+      "id": "7b4d",
+      "productId": "1",
+      "name": "Classic White T-Shirt",
+      "price": 499,
+      "image": "/images/tshirt.png",
+      "quantity": 1
+    }
+  ]
+}
